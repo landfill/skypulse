@@ -1,5 +1,7 @@
 # SKYPULSE
 
+## edit test
+
 PPI(Plan Position Indicator) 레이더 스타일의 실시간 다중 레이어 시각화 웹앱.
 
 군용 레이더 감성의 원형 스캔 UI로 현재 위치 주변의 실제 데이터를 표시합니다. 모바일 브라우저에서의 사용을 주 목적으로 설계했습니다.
@@ -70,3 +72,5 @@ npm run lint     # ESLint 검사
 
 > 항공기 레이어는 OpenSky Network가 클라우드 서버 IP를 차단하므로 로컬 환경에서만 동작합니다.
 > Vercel 배포 시 `NEXT_PUBLIC_DISABLE_AIRCRAFT=true` 설정으로 버튼을 숨깁니다.
+
+<!-- 커밋 테스트 -->
